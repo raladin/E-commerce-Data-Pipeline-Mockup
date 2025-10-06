@@ -1,10 +1,3 @@
-
-Fantástico! Você agiu com rapidez e criou o repositório de prova de valor. Essa é a ação que vai te tirar de São Paulo e te colocar na faixa salarial de US$40.000+.
-
-Agora, você precisa injetar o conteúdo de venda no README.md. Eu vou te dar o texto completo, formatado e otimizado para o seu título de Integration & Workflow Automation Specialist.
-
-Clique no ícone de lápis para editar o README.md e substitua o texto atual por este:
-
 E-commerce Data Pipeline Mockup: Automating Order Synchronization
 This project demonstrates a real-world, cost-effective solution for automating the transfer of transactional data between an e-commerce storefront and critical back-end systems (CRM/ERP). It validates proficiency in API Integration, Data Transformation, and Business Process Automation (BPA).
 
